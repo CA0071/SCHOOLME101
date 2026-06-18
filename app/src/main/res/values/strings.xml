@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grade Master Africa</string>
+    <string name="agent_service_title">Grade Master Africa</string>
+    <string name="agent_service_standby">Ready to help</string>
+    <string name="agent_service_processing">Thinking\u2026</string>
+    <string name="accessibility_service_description">Grade Master Africa AI Tutor</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_chat">Tutor</string>
+    <string name="nav_devices">Subjects</string>
+    <string name="nav_skills">Practice</string>
+    <string name="nav_schedule">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Settings Main List -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_ai_provider">AI Provider</string>
+    <string name="settings_connectors">Connectors</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_device">Device</string>
+    <string name="settings_data_storage">Data &amp; Storage</string>
+    <string name="settings_about">About</string>
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_section_security">ACCOUNT</string>
+    <string name="settings_section_system">SYSTEM</string>
+    <string name="settings_no_keys_configured">No keys configured</string>
+    <string name="settings_keys_configured">%1$s \u00b7 %2$d key%3$s</string>
+    <string name="settings_connectors_subtitle">%1$d of %2$d connected</string>
+    <string name="settings_permissions_subtitle">%1$s mode</string>
+    <string name="settings_configure_device">Configure device</string>
+    <string name="settings_clear_history">Clear history</string>
+
+    <!-- Settings Provider Page -->
+    <string name="settings_active">Active</string>
+    <string name="settings_no_keys_added">No keys added yet.</string>
+    <string name="settings_add_key">+ Add Key</string>
+    <string name="settings_your_keys">YOUR KEYS</string>
+    <string name="settings_model">MODEL</string>
+    <string name="settings_add_key_title">Add API Key</string>
+    <string name="settings_remove_key_title">Remove Key</string>
+    <string name="settings_remove_key_message">Remove the API key for %1$s? You can re-add it later.</string>
+    <string name="settings_remove">Remove</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_provider">Provider</string>
+    <string name="settings_has_key">(has key)</string>
+    <string name="settings_paste_token">Paste token here</string>
+    <string name="settings_token">Token</string>
+    <string name="settings_no_keys_message">No API keys configured</string>
+    <string name="settings_add_key_hint">Add a key below to get started.</string>
+
+    <!-- Settings Connectors Page -->
+    <string name="connector_connected">Connected</string>
+    <string name="connector_expired">Expired</string>
+    <string name="connector_not_connected">Not connected</string>
+    <string name="connector_disconnect">Disconnect</string>
+    <string name="connector_connect">Connect</string>
+    <string name="connector_client_id">Client ID</string>
+    <string name="connector_client_id_hint">Your OAuth Client ID</string>
+    <string name="connector_api_key">API Key</string>
+    <string name="connector_bot_token">Bot Token</string>
+    <string name="connector_enter_label">Enter your %1$s</string>
+    <string name="connector_save">Save</string>
+    <string name="connector_google_coming_soon">Google Sign-In integration coming soon</string>
+
+    <!-- Settings Permissions Page -->
+    <string name="permissions_mode">Permission Mode</string>
+    <string name="permissions_default_desc">Standard permissions for AI tutoring features.</string>
+    <string name="permissions_allowlist_desc">Only selected features will be enabled.</string>
+    <string name="permissions_bypass_desc">All features enabled without confirmation.</string>
+    <string name="permissions_tool_allowlist">FEATURE ALLOWLIST</string>
+
+    <!-- Settings Device Page -->
+    <string name="device_name_label">Device name</string>
+    <string name="device_name_placeholder">My Android Phone</string>
+    <string name="device_accessibility_service">AI Tutor Service</string>
+    <string name="device_accessibility_enabled">Active \u2014 Grade Master Africa is ready</string>
+    <string name="device_accessibility_disabled">Inactive \u2014 tap to activate</string>
+    <string name="device_enable">Enable</string>
+
+    <!-- Settings Data Page -->
+    <string name="data_storage">STORAGE</string>
+    <string name="data_conversation_history">Chat History</string>
+    <string name="data_clear_description">Remove all saved tutor conversations.</string>
+    <string name="data_clear_button">Clear Chat History</string>
+    <string name="data_clear_title">Clear History</string>
+    <string name="data_clear_warning">This will permanently delete all chat history. This action cannot be undone.</string>
+    <string name="data_clear_confirm">Clear</string>
+
+    <!-- Settings About Page -->
+    <string name="about_by_affiora">Grade Master Africa</string>
+    <string name="about_android_agent">AI Tutor \u2014 From Grade R to Postgrad</string>
+    <string name="about_description">Grade Master Africa is South Africa\'s most powerful AI tutoring app. Powered by real AI, built for the South African curriculum (CAPS + NQF).</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">AI Tutor</string>
+    <string name="chat_placeholder">Ask your tutor\u2026</string>
+    <string name="chat_search_placeholder">Search messages\u2026</string>
+    <string name="chat_status_connected">Ready</string>
+    <string name="chat_status_processing">Thinking\u2026</string>
+    <string name="chat_status_thinking">Thinking\u2026</string>
+    <string name="chat_status_error">Error</string>
+    <string name="chat_responding">Responding\u2026</string>
+    <string name="chat_conversations">Conversations</string>
+    <string name="chat_new_chat">New Chat</string>
+    <string name="chat_no_conversations">No conversations yet</string>
+    <string name="chat_copied">Copied to clipboard</string>
+    <string name="chat_system">System</string>
+    <string name="chat_tool">Tool</string>
+    <string name="chat_quick_morning">Explain differently</string>
+    <string name="chat_quick_calls">Give me an example</string>
+    <string name="chat_quick_schedule">Show step-by-step</string>
+    <string name="chat_camera">Camera</string>
+    <string name="chat_gallery">Gallery</string>
+    <string name="chat_file">File</string>
+
+    <!-- Exec Approval Dialog -->
+    <string name="approval_title">Action Approval</string>
+    <string name="approval_preview">Action Preview</string>
+    <string name="approval_parameters">Parameters</string>
+    <string name="approval_session">Allow for this session</string>
+    <string name="approval_permanent">Always allow permanently</string>
+    <string name="approval_auto_deny">Auto-deny in %1$ds</string>
+    <string name="approval_approve">Approve</string>
+    <string name="approval_deny">Deny</string>
+    <string name="approval_confirm">Confirm</string>
+
+    <!-- Confirmation Card -->
+    <string name="confirm_prefix">Confirm: %1$s</string>
+    <string name="confirm_button">Confirm</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!-- Risk Levels -->
+    <string name="risk_low">Low Risk</string>
+    <string name="risk_medium">Medium Risk</string>
+    <string name="risk_high">High Risk</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Grade Master Africa</string>
+    <string name="onboarding_welcome_subtitle">Your AI Tutor, Available 24/7. From Grade R to Postgrad.</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_connect_provider">Connect Your AI Provider</string>
+    <string name="onboarding_api_key_hint">Your API key is stored locally on this device and never sent to third parties.</string>
+    <string name="onboarding_api_key_label">API Key</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_permissions_title">Permissions</string>
+    <string name="onboarding_permissions_subtitle">Grade Master Africa needs these permissions to provide the best tutoring experience.</string>
+    <string name="onboarding_grant_permissions">Grant Permissions</string>
+    <string name="onboarding_permissions_result">%1$d granted, %2$d denied. You can grant denied permissions later in Settings.</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_skip">Skip for Now</string>
+    <string name="onboarding_choose_skills">Choose Your Subjects</string>
+    <string name="onboarding_skills_subtitle">Select the subjects you want to study. You can change these later.</string>
+    <string name="onboarding_ready">Ready!</string>
+    <string name="onboarding_ready_subtitle">Grade Master Africa is ready to help you smash every exam and master every subject!</string>
+    <string name="onboarding_start_chatting">Start Learning</string>
+
+    <!-- Subjects Screen (was Devices) -->
+    <string name="devices_title">Subjects</string>
+    <string name="devices_add">Add Subject</string>
+    <string name="devices_coming_soon">Coming Soon</string>
+    <string name="devices_empty_title">Choose your subjects</string>
+    <string name="devices_empty_subtitle">Select subjects from the CAPS curriculum to get started.</string>
+
+    <!-- Practice Screen (was Skills) -->
+    <string name="skills_title">Practice</string>
+    <string name="skills_create_ai">Generate Quiz</string>
+    <string name="skills_install_url">Upload Past Paper</string>
+    <string name="skills_browse">Browse Questions</string>
+    <string name="skills_install_dialog_title">Upload Past Paper</string>
+    <string name="skills_url_label">Paper URL</string>
+    <string name="skills_url_placeholder">https://example.com/paper.pdf</string>
+    <string name="skills_install">Upload</string>
+    <string name="skills_downloading">Downloading\u2026</string>
+    <string name="skills_fetching">Fetching paper\u2026</string>
+    <string name="skills_scanning">Scanning\u2026</string>
+    <string name="skills_security_scan">Processing paper\u2026</string>
+    <string name="skills_review">Review Paper</string>
+    <string name="skills_installing">Processing\u2026</string>
+    <string name="skills_saving">Saving \'%1$s\'\u2026</string>
+    <string name="skills_installed">Ready</string>
+    <string name="skills_installed_message">Paper \'%1$s\' processed and ready.</string>
+    <string name="skills_install_failed">Upload Failed</string>
+    <string name="skills_ok">OK</string>
+    <string name="skills_search">Search practice\u2026</string>
+    <string name="skills_warnings">Notes:</string>
+    <string name="skills_content_preview">Content preview:</string>
+
+    <!-- Progress Screen (was Cron/Schedule) -->
+    <string name="cron_title">Progress</string>
+    <string name="cron_empty_title">No study sessions yet</string>
+    <string name="cron_empty_subtitle">Start chatting with your AI tutor to track progress</string>
+    <string name="cron_new_schedule">Set Study Reminder</string>
+    <string name="cron_edit_schedule">Edit Reminder</string>
+    <string name="cron_name">Name</string>
+    <string name="cron_name_placeholder">Daily Maths revision</string>
+    <string name="cron_prompt">Study Goal</string>
+    <string name="cron_prompt_placeholder">What do you want to study?</string>
+    <string name="cron_interval">Interval</string>
+    <string name="cron_interval_hours">Interval (hours)</string>
+    <string name="cron_create">Create</string>
+    <string name="cron_update">Update</string>
+
+    <!-- Subscription -->
+    <string name="subscription_title">Choose Your Plan</string>
+    <string name="subscription_bronze">Bronze</string>
+    <string name="subscription_gold">Gold</string>
+    <string name="subscription_diamond">Diamond</string>
+    <string name="subscription_bronze_price">R99/month</string>
+    <string name="subscription_gold_price">R150/month</string>
+    <string name="subscription_diamond_price">R250/month</string>
+    <string name="subscription_free_limit">You\'ve used your free questions for today. Upgrade to continue learning!</string>
+    <string name="subscription_subscribe">Subscribe Now</string>
+    <string name="subscription_current">Current Plan</string>
+</resources>

@@ -1,0 +1,31 @@
+# Android
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures
+.externalNativeBuild/
+.cxx/
+local.properties
+app/release/
+*.apk
+*.aab
+*.jks
+*.keystore
+google-services.json
+
+# Vercel Backend
+vercel-backend/node_modules/
+vercel-backend/.env
+vercel-backend/.vercel/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "name": "grade-master-africa-backend",
+  "version": "1.0.0",
+  "description": "Grade Master Africa — AI Tutor Backend API",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Serverless functions - no build needed'",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/node": "^3.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

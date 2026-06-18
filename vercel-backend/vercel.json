@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/**/*.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "public/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/privacy", "dest": "/public/privacy.html" },
+    { "src": "/downloads/(.*)", "dest": "/public/downloads/$1" },
+    { "src": "/(.*)", "dest": "/public/$1" }
+  ],
+  "env": {
+    "OPENROUTER_API_KEY": "@openrouter-api-key",
+    "GOOGLE_AI_API_KEY": "@google-ai-api-key",
+    "PAYPAL_CLIENT_ID": "@paypal-client-id",
+    "PAYPAL_CLIENT_SECRET": "@paypal-client-secret",
+    "PAYPAL_MODE": "@paypal-mode",
+    "YOCO_SECRET_KEY": "@yoco-secret-key",
+    "YOCO_PUBLIC_KEY": "@yoco-public-key",
+    "DATABASE_URL": "@database-url",
+    "JWT_SECRET": "@jwt-secret"
+  }
+}

@@ -1,0 +1,17 @@
+name = "grademaster-api"
+main = "src/index.js"
+compatibility_date = "2026-06-18"
+account_id = "1fc010ac0c53b00f78b5000143e789ed"
+
+[vars]
+APP_NAME = "Grade Master Africa"
+
+# Secrets are set via: wrangler secret put OPENROUTER_API_KEY
+# OPENROUTER_API_KEY
+# GOOGLE_AI_API_KEY
+# PAYPAL_CLIENT_ID
+# PAYPAL_CLIENT_SECRET
+# PAYPAL_MODE
+# YOCO_SECRET_KEY
+# JWT_SECRET
+# DATABASE_URL

@@ -12,10 +12,10 @@ const SYSTEM_PROMPT = `You are Grade Master Africa, an expert AI tutor specialis
 
 // Model routing by subscription tier
 const MODEL_ROUTING = {
-  free: 'google/gemini-flash-1.5',
+  free: 'google/gemini-2.5-flash-lite',
   bronze: 'meta-llama/llama-3.3-70b-instruct',
-  gold: 'anthropic/claude-3.5-sonnet',
-  diamond: 'anthropic/claude-opus-4',
+  gold: 'anthropic/claude-sonnet-4.5',
+  diamond: 'anthropic/claude-opus-4.8',
 };
 
 // Daily question limits by tier
